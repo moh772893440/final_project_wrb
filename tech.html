@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تقنية | أخباراليوم</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style-tech.css">
+</head>
+<body>
+<header>
+  <div class="container bar">
+    <div class="logo">أخبار<span>اليوم</span></div>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="politics.html">سياسة</a>
+      <a href="sports.html">رياضة</a>
+      <a class="active" href="tech.html">تقنية</a>
+      <a href="contact.html">تواصل</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1><i class="fa-solid fa-microchip"></i> التقنية</h1>
+
+  <section class="grid">
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?q=80&w=1400&auto=format&fit=crop" alt="جهاز آبل">
+      <div class="card-body">
+        <h2>طموحات آبل في الذكاء الاصطناعي وراء تصميم «Air» الأحدث</h2>
+        <p>تقرير يوضح كيف تدفع آبل نحو أجهزة أخفّ مع تركيز على قدرات AI محلية داخل الجهاز لتجربة أسرع وأكثر خصوصية بعد حدث كوبرتينو الأخير.</p>
+        <p class="small">تفاصيل أوفى في تقرير رويترز:
+          <a href="https://www.reuters.com/default/artificial-intelligencer-ai-ambition-behind-apples-thin-air-2025-09-11/" target="_blank" rel="noopener">Reuters – Artificial Intelligencer (11 سبتمبر 2025)</a>
+        </p>
+      </div>
+    </article>
+
+    <aside class="card">
+      <div class="card-body">
+        <h3>أمن سيبراني مدفوع بالذكاء الاصطناعي</h3>
+        <p>تحذيرات من موجة «هجمات يوم صفر» تعتمد على وكلاء ذكيين قادرين على تخصيص الهجوم، مع دعوات لتبنّي أدوات AI-DR دفاعية.</p>
+        <p class="small"><a href="https://www.axios.com/newsletters/axios-ai-plus-eafb70c7-71fb-4dab-ba52-5006df10529e" target="_blank" rel="noopener">Axios AI+ (11 سبتمبر 2025)</a></p>
+      </div>
+    </aside>
+  </section>
+
+  <section style="margin-top:1rem" class="card">
+    <div class="card-body">
+      <h3>أسواق الطاقة وتأثيراتها التقنية</h3>
+      <p>استقرار برنت قرب 67–68$ يعكس مزيجًا من ضعف الطلب الأميركي ومخاطر جيوسياسية، ما قد يؤثر في تكاليف الحوسبة السحابية وسلاسل الإمداد.</p>
+      <p class="small">
+        <a href="https://www.reuters.com/business/energy/oil-prices-flat-amid-weak-us-demand-softening-economy-2025-09-11/" target="_blank" rel="noopener">Reuters – Oil</a> •
+        <a href="https://apnews.com/article/f4fb698b0d1e4a259c6427aa201c7672" target="_blank" rel="noopener">AP – Crude Futures</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="container" style="margin:1rem 0 2rem">© <span id="year"></span> أخباراليوم</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

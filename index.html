@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>أخباراليوم | الرئيسية</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+<link rel="stylesheet" href="css/sytle-index.css">
+</head>
+<body>
+<header>
+  <div class="container topbar">
+    <div class="logo">أخبار<span>اليوم</span></div>
+    <button class="menu-toggle" aria-label="Toggle Menu"><i class="fa fa-bars"></i></button>
+    <nav class="nav" id="mainNav">
+      <a href="index.html" class="active">الرئيسية</a>
+      <a href="politics.html">سياسة</a>
+      <a href="sports.html">رياضة</a>
+      <a href="tech.html">تقنية</a>
+      <a href="contact.html">تواصل</a>
+      <a href="./login.html" class="btn btn-small" id="loginLink" target="_self">دخول</a>
+  <a href="./register.html" class="btn btn-outline btn-small" target="_self">تسجيل</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-slider" id="heroSlider">
+      <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1600&auto=format&fit=crop')">
+        <div class="slide-caption"><h1>أخبار وتحليلات يومية من مصادر موثوقة</h1><p>سياسة، رياضة، تقنية، اقتصاد… كل ما يهمك في مكان واحد.</p></div>
+      </div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1503428593586-e225b39bddfe?q=80&w=1600&auto=format&fit=crop')">
+        <div class="slide-caption"><h1>متابعة الأسواق والطاقة لحظة بلحظة</h1><p>ملخصات سريعة وروابط مباشرة للمصادر الأصلية.</p></div>
+      </div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1600&auto=format&fit=crop')">
+        <div class="slide-caption"><h1>أحدث تطورات التقنية والذكاء الاصطناعي</h1><p>مراجعات وتحديثات وتأثيرها على حياتنا.</p></div>
+      </div>
+      <button class="slider-btn prev">&#10094;</button>
+      <button class="slider-btn next">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- آخر الأخبار (مختارة اليوم/هذا الأسبوع) -->
+  <section class="container">
+    <h2 class="section-title"><i class="fa-solid fa-bolt"></i> آخر الأخبار</h2>
+    <div class="grid-4">
+      <!-- 1 سياسة دولية -->
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=1200&auto=format&fit=crop" alt="قمة دولية">
+        <div class="card-body">
+          <div class="meta"><span class="tag">سياسة</span><span>11 سبتمبر 2025</span></div>
+          <h3>قمة تقودها الصين تدفع لرؤية «نظام عالمي» بديل</h3>
+          <p class="small">الرئيس الصيني شي جين بينغ يدفع باتجاه ترتيب اقتصادي وأمني يركز على «الجنوب العالمي» خلال قمة واسعة التمثيل.</p>
+          <a class="btn btn-small" href="https://www.reuters.com/world/china/chinas-xi-pushes-new-global-order-flanked-by-leaders-russia-india-2025-09-01/" target="_blank" rel="noopener">المصدر: Reuters</a>
+        </div>
+      </article>
+      <!-- 2 نفط وأسواق -->
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1200&auto=format&fit=crop" alt="النفط">
+        <div class="card-body">
+          <div class="meta"><span class="tag">اقتصاد</span><span>11 سبتمبر 2025</span></div>
+          <h3>النفط مستقر مع مؤشرات ضعف الطلب الأميركي</h3>
+          <p class="small">برنت يدور قرب ~67.5$ للبرميل وسط زيادة مفاجئة في المخزون وتوقعات خفض فائدة أميركي.</p>
+          <a class="btn btn-small" href="https://www.reuters.com/business/energy/oil-prices-flat-amid-weak-us-demand-softening-economy-2025-09-11/" target="_blank" rel="noopener">المصدر: Reuters</a>
+        </div>
+      </article>
+      <!-- 3 تقنية/آبل -->
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop" alt="آبل والذكاء الاصطناعي">
+        <div class="card-body">
+          <div class="meta"><span class="tag">تقنية</span><span>11 سبتمبر 2025</span></div>
+          <h3>طموح آبل في الذكاء الاصطناعي وراء «Air» الجديدة</h3>
+          <p class="small">تقرير يشرح كيف تدفع آبل باتجاه أجهزة أرقّ مدعومة بقدرات AI مدمجة بعد حدث كوبرتينو.</p>
+          <a class="btn btn-small" href="https://www.reuters.com/default/artificial-intelligencer-ai-ambition-behind-apples-thin-air-2025-09-11/" target="_blank" rel="noopener">المصدر: Reuters</a>
+        </div>
+      </article>
+      <!-- 4 أمن سيبراني/ذكاء اصطناعي -->
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=1200&auto=format&fit=crop" alt="أمن سيبراني">
+        <div class="card-body">
+          <div class="meta"><span class="tag">تقنية</span><span>11 سبتمبر 2025</span></div>
+          <h3>تحذيرات من «هجمات يوم صفر بالذكاء الاصطناعي»</h3>
+          <p class="small">خبراء يحذرون من اقتراب حقبة هجمات مستقلة يصعب تتبّعها، ودعوات لتطوير أدوات AI-DR دفاعية.</p>
+          <a class="btn btn-small" href="https://www.axios.com/newsletters/axios-ai-plus-eafb70c7-71fb-4dab-ba52-5006df10529e" target="_blank" rel="noopener">المصدر: Axios AI+</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- أقسام -->
+  <section class="container" style="margin-top:1.5rem">
+    <h2 class="section-title"><i class="fa-solid fa-layer-group"></i> الأقسام</h2>
+    <div class="grid-3">
+      <article class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/United_Nations_Headquarters.JPG/2448px-United_Nations_Headquarters.JPG" alt="سياسة">
+        <div class="card-body"><h3>سياسة</h3><p>تحليلات ومتابعات للقمم والاتفاقيات وتأثيراتها الإقليمية.</p><a class="btn" href="politics.html">دخول القسم</a></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1200&auto=format&fit=crop" alt="رياضة">
+        <div class="card-body"><h3>رياضة</h3><p>نتائج فورية، تقارير فنية، وترتيبات الدوريات.</p><a class="btn" href="sports.html">دخول القسم</a></div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" alt="تقنية">
+        <div class="card-body"><h3>تقنية</h3><p>أجهزة جديدة، تحديثات أنظمة، وأمن سيبراني مدفوع بالذكاء الاصطناعي.</p><a class="btn" href="tech.html">دخول القسم</a></div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div><h4>أخباراليوم</h4><p>منصة أخبارية تدريبية تُلخّص أهم المستجدات بروابط المصادر الأصلية.</p></div>
+    <div><h4>روابط</h4><ul style="list-style:none;padding:0;margin:0">
+      <li><a href="index.html">الرئيسية</a></li><li><a href="politics.html">سياسة</a></li>
+      <li><a href="sports.html">رياضة</a></li><li><a href="tech.html">تقنية</a></li><li><a href="contact.html">تواصل</a></li>
+    </ul></div>
+    <div><h4>تابعنا</h4><div class="social">
+      <a href="#"><i class="fab fa-facebook"></i></a><a href="#"><i class="fab fa-x-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a>
+    </div></div>
+  </div>
+  <div class="container small" style="margin-top:1rem">© <span id="year"></span> جميع الحقوق محفوظة.</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+<script src="js/js-index.js"></script>
+</body>
+</html>

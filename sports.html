@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>رياضة | أخباراليوم</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style-sports.css">
+</head>
+<body>
+<header>
+  <div class="container bar">
+    <div class="logo">أخبار<span>اليوم</span></div>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="politics.html">سياسة</a>
+      <a class="active" href="sports.html">رياضة</a>
+      <a href="tech.html">تقنية</a>
+      <a href="contact.html">تواصل</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1><i class="fa-solid fa-futbol"></i> الرياضة</h1>
+
+  <section class="grid">
+    <article class="card">
+      <div class="card-body">
+        <h2>نتائج حديثة مختارة</h2>
+        <div class="match">
+          <div class="team"><img src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?w=64&auto=format&fit=crop" width="24" alt="">هارفارد</div>
+          <strong>3 - 1</strong>
+          <div class="team">كاليفورنيا<img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?w=64&auto=format&fit=crop" width="24" alt=""></div>
+        </div>
+        <p class="small" style="margin:.6rem 0">للتفاصيل والجدول الرسمي للمباراة:
+          <a href="https://ivyleague.com/boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2F3yUPHqIr8FwBrILt2e7IYszLxb9jg0nl6OUHAAw9WyzANPEGE53tg95NOnxEmQU%2F3%2BMtdnED%2BHt9gRWV%2BSB%2Fq9GASzIhe57RM9TRWNcsNihCLMo%3D&path=msoc" target="_blank" rel="noopener">Ivy League Box Score (10 سبتمبر 2025)</a>
+        </p>
+        <hr style="border-color:#334155">
+        <p class="small">تغطية أوسع للمباريات والنتائج حسب الأسبوع:
+          <a href="https://www.ncaa.com/news/football/article/2025-09-07/college-football-scores-top-25-rankings-schedule-scores-week-3" target="_blank" rel="noopener">NCAA Week 3</a>
+        </p>
+      </div>
+    </article>
+
+    <aside class="card">
+      <div class="card-body">
+        <h3>عناوين سريعة</h3>
+        <ul>
+          <li>جدولة المباريات المؤجلة تُعلن هذا الأسبوع.</li>
+          <li>أرقام قياسية لحراس المرمى في التصديات المتتالية.</li>
+          <li>تقارير فنية تُبرز ارتفاع نسق الضغط العالي.</li>
+        </ul>
+      </div>
+    </aside>
+  </section>
+
+  <section style="margin-top:1rem" class="card">
+    <div class="card-body">
+      <h3>ترتيب مبسّط (مثال توضيحي)</h3>
+      <table>
+        <thead><tr><th>#</th><th>الفريق</th><th>لعب</th><th>نقاط</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>هارفارد</td><td>3</td><td>9</td></tr>
+          <tr><td>2</td><td>كاليفورنيا</td><td>6</td><td>7</td></tr>
+        </tbody>
+      </table>
+      <p class="small">* الأرقام في الجدول توضيحية للعرض فقط؛ نتائج المباراة موثّقة في الرابط أعلاه.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="container" style="margin:1rem 0 2rem">© <span id="year"></span> أخباراليوم</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

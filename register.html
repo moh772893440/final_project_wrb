@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>إنشاء حساب | أخباراليوم</title>
+
+  <!-- أيقونات + Toast -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+
+  <link rel="stylesheet" href="css/style-register.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="head">
+        <i class="fa-solid fa-user-plus"></i>
+        <div class="logo">أخبار<span>اليوم</span></div>
+      </div>
+
+      <div class="body">
+        <!-- يظهر إذا كانت هناك جلسة دخول -->
+        <div id="sessionAlert" class="alert" role="status" aria-live="polite"></div>
+
+        <h2 style="margin:.4rem 0 1rem">إنشاء حساب</h2>
+
+        <form id="registerForm" novalidate class="grid">
+          <div>
+            <label for="name">الاسم الكامل</label>
+            <input id="name" type="text" name="name" minlength="3" required placeholder="الاسم كما سيظهر في الموقع" autocomplete="name">
+          </div>
+
+          <div>
+            <label for="email">البريد الإلكتروني</label>
+            <input id="email" type="email" name="email" required placeholder="example@mail.com" autocomplete="email">
+          </div>
+
+          <div class="field">
+            <label for="password">كلمة المرور</label>
+            <input id="password" type="password" name="password" minlength="6" required placeholder="6 أحرف على الأقل" autocomplete="new-password">
+            <button class="toggle-pass" type="button" data-target="password" aria-label="إظهار/إخفاء كلمة المرور"><i class="fa-regular fa-eye"></i></button>
+          </div>
+
+          <div class="field">
+            <label for="confirm">تأكيد كلمة المرور</label>
+            <input id="confirm" type="password" name="confirm" minlength="6" required placeholder="أعد كتابة كلمة المرور" autocomplete="new-password">
+            <button class="toggle-pass" type="button" data-target="confirm" aria-label="إظهار/إخفاء كلمة المرور"><i class="fa-regular fa-eye"></i></button>
+          </div>
+
+          <button class="btn" type="submit">تسجيل</button>
+        </form>
+
+        <div class="alt">
+          لديك حساب بالفعل؟ <a href="./login.html">تفضّل إلى تسجيل الدخول</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+  <script src="js/js-register.js"></script>
+</body>
+</html>
